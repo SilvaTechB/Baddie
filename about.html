@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About — Baddie (18+)</title>
+<meta name="description" content="About Baddie: modern search, streaming and downloads for adults.">
+<meta name="theme-color" content="#070405">
+<link rel="canonical" id="canonicalLink" href="/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Baddie">
+<meta property="og:title" id="ogTitle" content="About — Baddie (18+)">
+<meta property="og:description" id="ogDescription" content="About Baddie: modern search, streaming and downloads for adults.">
+<meta property="og:url" id="ogUrl" content="/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" id="twitterTitle" content="About — Baddie (18+)">
+<meta name="twitter:description" id="twitterDescription" content="About Baddie: modern search, streaming and downloads for adults.">
+<link rel="stylesheet" href="/assets/app.css">
+</head>
+<body data-page="about">
+<div id="agegate">
+  <div class="gate">
+    <div class="big">18+</div>
+    <h1>Adults only</h1>
+    <p class="muted">This website contains adult content. By entering you confirm you are 18 years or older and it is legal to view adult content where you live.</p>
+    <div class="row center-row">
+      <button class="btn" id="enterBtn" type="button">I am 18+ — Enter</button>
+      <button class="btn ghost" type="button" id="exitBtn">Exit</button>
+    </div>
+    <p class="muted gate-note">Your age confirmation is remembered only for this browser session. Favorites and history stay in your browser storage — see <a href="/privacy">Privacy</a>.</p>
+  </div>
+</div>
+
+<header>
+  <div class="bar">
+    <a class="logo" href="/" aria-label="Baddie home"><b>B</b><span>BADDIE<small>WATCH · DOWNLOAD · 18+</small></span></a>
+    <form class="search" id="searchForm" action="/search" method="get">
+      <select id="mode" name="mode" aria-label="Search mode">
+        <option value="search">Videos</option>
+        <option value="category">Category</option>
+        <option value="actor">Actor</option>
+      </select>
+      <input id="query" name="q" placeholder="Search videos, category slug or actor name…" autocomplete="off">
+      <button class="btn" type="submit">Search</button>
+    </form>
+    <button class="btn ghost" id="pasteBtn" type="button">Paste link</button>
+    <button class="btn ghost" id="sharePageBtn" type="button" aria-label="Share this page">↗ Share</button>
+  </div>
+  <nav class="mainnav" aria-label="Main navigation">
+      <a class="navlink" href="/">Home</a>
+      <a class="navlink" href="/categories">Categories</a>
+      <a class="navlink" href="/favorites">★ Favorites</a>
+      <a class="navlink" href="/history">History</a>
+      <a class="navlink" href="/batch">Batch download</a>
+  </nav>
+</header>
+
+<main>
+  <article class="legal">
+    <p class="eyebrow">18+ · About</p>
+    <h1>About Baddie</h1>
+    <p>Baddie is a modern, mobile-first interface for searching, streaming and downloading adult videos, powered by the <a href="https://apis.obedtech.co.ke" target="_blank" rel="noopener noreferrer">Obed Tech API</a>.</p>
+    <h2>What you can do</h2>
+    <ul>
+      <li>Search videos, browse <a href="/categories">categories</a>, and look up actors.</li>
+      <li>Watch in HD or SD, download in the same tab, and open related videos.</li>
+      <li>Save <a href="/favorites">favorites</a> and revisit your <a href="/history">history</a> — stored only in your browser.</li>
+      <li>Share any page or video with its clean Baddie link.</li>
+      <li>Use <a href="/batch">batch download</a> for up to 10 links at once.</li>
+    </ul>
+    <h2>Trust &amp; safety</h2>
+    <p>Adults only (18+), no account or password collection in this site's code, and honest pages for <a href="/privacy">privacy</a>, <a href="/terms">terms</a> and <a href="/dmca">copyright reports</a>.</p>
+  </article>
+</main>
+
+<footer>
+  <nav class="footnav" aria-label="Footer navigation">
+      <a href="/">Home</a>
+      <a href="/categories">Categories</a>
+      <a href="/favorites">★ Favorites</a>
+      <a href="/history">History</a>
+      <a href="/batch">Batch download</a>
+      <a href="/about">About</a>
+      <a href="/privacy">Privacy</a>
+      <a href="/terms">Terms</a>
+      <a href="/dmca">DMCA / Report</a>
+  </nav>
+  <div class="sharebar" aria-label="Share">
+          <span class="sharelabel">Share Baddie</span>
+          <button class="sharebtn" type="button" data-share-scope="page" data-share="native"><span class="dot">↗</span>Share</button>
+          <button class="sharebtn" type="button" data-share-scope="page" data-share="copy"><span class="dot">⧉</span>Copy link</button>
+          <button class="sharebtn" type="button" data-share-scope="page" data-share="whatsapp"><span class="dot">WA</span>WhatsApp</button>
+          <button class="sharebtn" type="button" data-share-scope="page" data-share="x"><span class="dot">X</span>X</button>
+          <button class="sharebtn" type="button" data-share-scope="page" data-share="telegram"><span class="dot">TG</span>Telegram</button>
+        </div>
+  <p>Baddie · Adults only (18+) · Powered by <a href="https://apis.obedtech.co.ke" target="_blank" rel="noopener noreferrer">Obed Tech API</a></p>
+</footer>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="/assets/app.js" defer></script>
+</body>
+</html>
